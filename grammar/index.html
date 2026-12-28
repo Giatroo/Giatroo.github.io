@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <!-- The course itself is a private claude.ai page, which can't have its own app icon.
+       This page carries the icon: install it, and the installed app goes straight to the course. -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#FAFAF8" />
+    <title>Grammar course</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      const COURSE = 'https://claude.ai/artifact/6f4tJDKtqzCAoCQsDWnFjX'
+      // Only the installed app skips this page. In a browser tab it has to stay open to be installed.
+      if (new URLSearchParams(location.search).has('open')) location.replace(COURSE)
+    </script>
+    <style>
+      @font-face {
+        font-family: 'Nunito';
+        font-weight: 200 1000;
+        font-display: swap;
+        src: url('../fonts/nunito-latin-wght-normal.woff2') format('woff2');
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: #fafaf8; color: #1c1c1a; font: 17px/1.5 'Nunito', system-ui, sans-serif; }
+      main { max-width: 22rem; text-align: center; }
+      img { display: block; width: 96px; height: 96px; margin: 0 auto 20px; }
+      h1 { margin: 0; font-size: 26px; line-height: 1.25; }
+      p { text-wrap: balance; margin: 8px 0 24px; color: #5c5a55; }
+      .open { display: inline-block; padding: 12px 24px; border-radius: 10px; background: #6b3f7c; color: #fff; font-weight: 700; text-decoration: none; }
+      .open:hover { background: #523060; }
+      .tip { margin: 24px 0 0; font-size: 15px; }
+      :focus-visible { outline: 2px solid #6b3f7c; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="./favicon.svg" alt="" width="96" height="96" />
+      <h1>Grammar course</h1>
+      <p>British English lessons with Claude as the teacher.</p>
+      <a class="open" href="https://claude.ai/artifact/6f4tJDKtqzCAoCQsDWnFjX">Open the course</a>
+      <p class="tip">To keep it as an app, choose “Add to phone” in the browser’s menu, or “Install” on a computer.</p>
+    </main>
+  </body>
+</html>
